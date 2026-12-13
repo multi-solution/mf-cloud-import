@@ -84,10 +84,10 @@ codex mcp login mfc_ca
 Claude 版と同じスクリプトを、**ご自身でターミナルから**実行します（Client Secret を入力するため、AIには実行させません）。
 
 ```bash
-python3 ~/.codex/plugins/cache/mf-cloud-import/mf-cloud-import/0.1.0/scripts/oauth_init.py
+python3 ~/.codex/plugins/cache/mf-cloud-import/mf-cloud-import/0.1.1/scripts/oauth_init.py
 ```
 
-> `0.1.0` の部分は、入れたプラグインの版です。見つからないときは
+> `0.1.1` の部分は、入れたプラグインの版です。見つからないときは
 > `~/.codex/plugins/cache/mf-cloud-import/mf-cloud-import/` の中のフォルダ名に合わせてください。
 > **Claude 版ですでに設定済みなら、この手順は不要です**（同じ `~/.mfc/credentials.json` を使います）。
 
